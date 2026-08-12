@@ -1,11 +1,81 @@
-rank,candidate,similarity_score,skill_match,experience_score,education_score,final_score,matched_skills,recommendation
-1,candidate_09.txt,40.19,88.24,75.0,100.0,67.55,"java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, jpa, hibernate, maven",GOOD MATCH
-2,candidate_03.txt,26.81,82.35,33.33,100.0,52.09,"java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jpa, hibernate, maven",GOOD MATCH
-3,candidate_01.txt,30.47,76.47,25.0,100.0,50.13,"java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, maven",GOOD MATCH
-4,candidate_04.txt,30.34,47.06,20.83,100.0,40.42,"java, core java, sql, mysql, html, css, javascript, git",MODERATE MATCH
-5,candidate_06.txt,26.22,35.29,41.67,100.0,39.41,"java, core java, sql, mysql, git, jdbc",MODERATE MATCH
-6,candidate_05.txt,20.55,47.06,25.0,100.0,37.34,"java, sql, html, css, javascript, git, github, react",MODERATE MATCH
-7,candidate_08.txt,15.29,41.18,0.0,100.0,28.47,"java, core java, sql, html, css, javascript, git",MODERATE MATCH
-8,candidate_07.txt,9.84,5.88,29.17,100.0,21.53,sql,WEAK MATCH
-9,candidate_02.txt,12.05,17.65,16.67,50.0,18.45,"sql, html, css",WEAK MATCH
-10,candidate_10.txt,11.49,0.0,16.67,0.0,7.93,,WEAK MATCH
+rank,candidate,similarity_score,skill_match,experience_score,education_score,final_score,matched_skills,recommendation,reasoning
+1,candidate_09.txt,40.19,88.24,75.0,100.0,67.55,"java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, jpa, hibernate, maven",GOOD MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"
+2,candidate_03.txt,26.81,82.35,33.33,100.0,52.09,"java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jpa, hibernate, maven",GOOD MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"
+3,candidate_01.txt,30.47,76.47,25.0,100.0,50.13,"java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, maven",GOOD MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"
+4,candidate_04.txt,30.34,47.06,20.83,100.0,40.42,"java, core java, sql, mysql, html, css, javascript, git",MODERATE MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"
+5,candidate_06.txt,26.22,35.29,41.67,100.0,39.41,"java, core java, sql, mysql, git, jdbc",MODERATE MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"
+6,candidate_05.txt,20.55,47.06,25.0,100.0,37.34,"java, sql, html, css, javascript, git, github, react",MODERATE MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"
+7,candidate_08.txt,15.29,41.18,0.0,100.0,28.47,"java, core java, sql, html, css, javascript, git",MODERATE MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"
+8,candidate_07.txt,9.84,5.88,29.17,100.0,21.53,sql,WEAK MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"
+9,candidate_02.txt,12.05,17.65,16.67,50.0,18.45,"sql, html, css",WEAK MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"
+10,candidate_10.txt,11.49,0.0,16.67,0.0,7.93,,WEAK MATCH,"AI reasoning unavailable: OpenAI API error 401: {
+  ""error"": {
+    ""message"": ""Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_api_key""
+  }
+}"

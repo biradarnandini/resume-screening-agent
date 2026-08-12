@@ -13,30 +13,36 @@ from app.scorer import (
     get_matched_skills
 )
 
+from app.llm_reasoner import (
+    generate_candidate_reasoning
+)
 
-# --------------------------------------------------
-# Load Job Description
-# --------------------------------------------------
 
-jd_path = Path("data/job_description.txt")
+# ============================================================
+# LOAD JOB DESCRIPTION
+# ============================================================
+
+jd_path = Path(
+    "data/job_description.txt"
+)
 
 jd_text = jd_path.read_text(
     encoding="utf-8"
 )
 
 
-# --------------------------------------------------
-# Load Resumes
-# --------------------------------------------------
+# ============================================================
+# LOAD RESUMES
+# ============================================================
 
 resumes = load_resumes(
     "data/resumes"
 )
 
 
-# --------------------------------------------------
-# Score Each Candidate
-# --------------------------------------------------
+# ============================================================
+# SCREEN CANDIDATES
+# ============================================================
 
 results = []
 
@@ -74,48 +80,102 @@ for resume in resumes:
     )
 
 
-    # --------------------------------------------------
-    # Recommendation
-    # --------------------------------------------------
+    # ========================================================
+    # RECOMMENDATION
+    # ========================================================
 
     if final_score >= 70:
+
         recommendation = "STRONG MATCH"
 
     elif final_score >= 45:
+
         recommendation = "GOOD MATCH"
 
     elif final_score >= 25:
+
         recommendation = "MODERATE MATCH"
 
     else:
+
         recommendation = "WEAK MATCH"
 
 
+    # ========================================================
+    # AI REASONING
+    # ========================================================
+
+    try:
+
+        reasoning = generate_candidate_reasoning(
+
+            candidate_name=resume["filename"],
+
+            resume_text=resume["text"],
+
+            similarity_score=similarity_score,
+
+            skill_score=skill_score,
+
+            experience_score=experience_score,
+
+            education_score=education_score,
+
+            final_score=final_score,
+
+            matched_skills=", ".join(
+                matched_skills
+            ),
+
+            recommendation=recommendation
+        )
+
+    except Exception as error:
+
+        reasoning = (
+            "AI reasoning unavailable: "
+            + str(error)
+        )
+
+
+    # ========================================================
+    # SAVE RESULT
+    # ========================================================
+
     results.append({
 
-        "candidate": resume["filename"],
+        "candidate":
+            resume["filename"],
 
-        "similarity_score": similarity_score,
+        "similarity_score":
+            similarity_score,
 
-        "skill_match": skill_score,
+        "skill_match":
+            skill_score,
 
-        "experience_score": experience_score,
+        "experience_score":
+            experience_score,
 
-        "education_score": education_score,
+        "education_score":
+            education_score,
 
-        "final_score": final_score,
+        "final_score":
+            final_score,
 
-        "matched_skills": ", ".join(
-            matched_skills
-        ),
+        "matched_skills":
+            ", ".join(matched_skills),
 
-        "recommendation": recommendation
+        "recommendation":
+            recommendation,
+
+        "reasoning":
+            reasoning
     })
 
 
-# --------------------------------------------------
-# Rank Candidates
-# --------------------------------------------------
+# ============================================================
+# RANK
+# ============================================================
 
 results.sort(
     key=lambda candidate:
@@ -123,8 +183,6 @@ results.sort(
     reverse=True
 )
 
-
-# Add rank
 
 for rank, candidate in enumerate(
     results,
@@ -134,11 +192,13 @@ for rank, candidate in enumerate(
     candidate["rank"] = rank
 
 
-# --------------------------------------------------
-# Display Results
-# --------------------------------------------------
+# ============================================================
+# DISPLAY RESULTS
+# ============================================================
 
-print("\n" + "=" * 110)
+print("\n")
+
+print("=" * 110)
 
 print(
     "RESUME SCREENING RESULTS"
@@ -198,19 +258,30 @@ for candidate in results:
         f"{candidate['recommendation']}"
     )
 
+    print(
+        f"AI Reasoning: "
+        f"{candidate['reasoning']}"
+    )
+
     print("-" * 110)
 
 
-# --------------------------------------------------
-# Save CSV
-# --------------------------------------------------
+# ============================================================
+# OUTPUT DIRECTORY
+# ============================================================
 
-output_folder = Path("outputs")
+output_folder = Path(
+    "outputs"
+)
 
 output_folder.mkdir(
     exist_ok=True
 )
 
+
+# ============================================================
+# CSV OUTPUT
+# ============================================================
 
 csv_path = (
     output_folder
@@ -219,15 +290,26 @@ csv_path = (
 
 
 fieldnames = [
+
     "rank",
+
     "candidate",
+
     "similarity_score",
+
     "skill_match",
+
     "experience_score",
+
     "education_score",
+
     "final_score",
+
     "matched_skills",
-    "recommendation"
+
+    "recommendation",
+
+    "reasoning"
 ]
 
 
@@ -249,9 +331,9 @@ with csv_path.open(
     )
 
 
-# --------------------------------------------------
-# Save JSON
-# --------------------------------------------------
+# ============================================================
+# JSON OUTPUT
+# ============================================================
 
 json_path = (
     output_folder
@@ -271,11 +353,13 @@ with json_path.open(
     )
 
 
-# --------------------------------------------------
-# Final Message
-# --------------------------------------------------
+# ============================================================
+# FINISHED
+# ============================================================
 
-print("\n" + "=" * 110)
+print("\n")
+
+print("=" * 110)
 
 print(
     "Output files created:"

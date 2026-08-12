@@ -8,6 +8,7 @@
         "final_score": 67.55,
         "matched_skills": "java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, jpa, hibernate, maven",
         "recommendation": "GOOD MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 1
     },
     {
@@ -19,6 +20,7 @@
         "final_score": 52.09,
         "matched_skills": "java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jpa, hibernate, maven",
         "recommendation": "GOOD MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 2
     },
     {
@@ -30,6 +32,7 @@
         "final_score": 50.13,
         "matched_skills": "java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, maven",
         "recommendation": "GOOD MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 3
     },
     {
@@ -41,6 +44,7 @@
         "final_score": 40.42,
         "matched_skills": "java, core java, sql, mysql, html, css, javascript, git",
         "recommendation": "MODERATE MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 4
     },
     {
@@ -52,6 +56,7 @@
         "final_score": 39.41,
         "matched_skills": "java, core java, sql, mysql, git, jdbc",
         "recommendation": "MODERATE MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 5
     },
     {
@@ -63,6 +68,7 @@
         "final_score": 37.34,
         "matched_skills": "java, sql, html, css, javascript, git, github, react",
         "recommendation": "MODERATE MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 6
     },
     {
@@ -74,6 +80,7 @@
         "final_score": 28.47,
         "matched_skills": "java, core java, sql, html, css, javascript, git",
         "recommendation": "MODERATE MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 7
     },
     {
@@ -85,6 +92,7 @@
         "final_score": 21.53,
         "matched_skills": "sql",
         "recommendation": "WEAK MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 8
     },
     {
@@ -96,6 +104,7 @@
         "final_score": 18.45,
         "matched_skills": "sql, html, css",
         "recommendation": "WEAK MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 9
     },
     {
@@ -107,6 +116,7 @@
         "final_score": 7.93,
         "matched_skills": "",
         "recommendation": "WEAK MATCH",
+        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
         "rank": 10
     }
 ]

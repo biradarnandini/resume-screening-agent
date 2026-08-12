@@ -33,13 +33,12 @@ def tokenize(text):
 
 
 def calculate_similarity(jd_text, resume_text):
-    """Calculate TF-IDF cosine similarity."""
+    """Calculate TF-IDF-style cosine similarity."""
 
     jd_words = tokenize(jd_text)
     resume_words = tokenize(resume_text)
 
     documents = [jd_words, resume_words]
-
     vocabulary = set(jd_words + resume_words)
 
     if not vocabulary:
@@ -81,7 +80,8 @@ def calculate_similarity(jd_text, resume_text):
     resume_vector = vectors[1]
 
     dot_product = sum(
-        jd_vector.get(word, 0) * resume_vector.get(word, 0)
+        jd_vector.get(word, 0)
+        * resume_vector.get(word, 0)
         for word in vocabulary
     )
 
@@ -117,10 +117,9 @@ def get_required_skills(jd_text):
 
 
 def get_matched_skills(jd_text, resume_text):
-    """Find JD skills that are also present in the resume."""
+    """Find JD skills present in the resume."""
 
     required_skills = get_required_skills(jd_text)
-
     resume_lower = resume_text.lower()
 
     return [
@@ -151,14 +150,13 @@ def calculate_skill_match(jd_text, resume_text):
 
 def calculate_experience_score(jd_text, resume_text):
     """
-    Compare candidate experience with the experience
-    requirement in the job description.
+    Compare candidate experience with
+    the JD experience requirement.
     """
 
     jd_lower = jd_text.lower()
     resume_lower = resume_text.lower()
 
-    # Extract maximum required years from JD.
     jd_year_matches = re.findall(
         r"(\d+(?:\.\d+)?)\s*(?:-|to)?\s*(\d+(?:\.\d+)?)?\s*years?",
         jd_lower
@@ -167,17 +165,18 @@ def calculate_experience_score(jd_text, resume_text):
     required_years = 0.0
 
     if jd_year_matches:
+
         first_match = jd_year_matches[0]
 
         try:
             first_year = float(first_match[0])
+
             second_year = (
                 float(first_match[1])
                 if first_match[1]
                 else first_year
             )
 
-            # For "0–2 years", use the upper bound: 2.
             required_years = max(
                 first_year,
                 second_year
@@ -186,7 +185,6 @@ def calculate_experience_score(jd_text, resume_text):
         except ValueError:
             required_years = 0.0
 
-    # Extract candidate's years of experience.
     resume_year_matches = re.findall(
         r"(\d+(?:\.\d+)?)\s*years?",
         resume_lower
@@ -195,21 +193,23 @@ def calculate_experience_score(jd_text, resume_text):
     candidate_years = 0.0
 
     if resume_year_matches:
+
         try:
             candidate_years = max(
                 float(year)
                 for year in resume_year_matches
             )
+
         except ValueError:
             candidate_years = 0.0
 
-    # Convert months to approximate years.
     month_matches = re.findall(
         r"(\d+)\s*months?",
         resume_lower
     )
 
     if month_matches:
+
         try:
             month_years = max(
                 float(months) / 12
@@ -224,20 +224,15 @@ def calculate_experience_score(jd_text, resume_text):
         except ValueError:
             pass
 
-    # Fresher = 0 years.
     if "fresher" in resume_lower:
         candidate_years = 0.0
 
-    # If JD does not specify a meaningful experience
-    # requirement, don't penalize candidates.
     if required_years == 0:
         return 100.0
 
-    # Candidate meets or exceeds requirement.
     if candidate_years >= required_years:
         return 100.0
 
-    # Partial experience match.
     return round(
         (candidate_years / required_years) * 100,
         2
@@ -246,8 +241,8 @@ def calculate_experience_score(jd_text, resume_text):
 
 def calculate_education_score(jd_text, resume_text):
     """
-    Compare the candidate's education with the
-    education requirement in the JD.
+    Compare candidate education with
+    the JD education requirement.
     """
 
     jd_lower = jd_text.lower()
@@ -260,7 +255,6 @@ def calculate_education_score(jd_text, resume_text):
         "software engineering"
     ]
 
-    # Check whether JD asks for a relevant technical degree.
     jd_requires_technical_degree = any(
         degree in jd_lower
         for degree in relevant_degrees
@@ -269,12 +263,11 @@ def calculate_education_score(jd_text, resume_text):
     if not jd_requires_technical_degree:
         return 100.0
 
-    # Exact/relevant field match.
     for degree in relevant_degrees:
+
         if degree in resume_lower:
             return 100.0
 
-    # Other engineering degree gets partial credit.
     if "engineering" in resume_lower:
         return 50.0
 
@@ -283,12 +276,12 @@ def calculate_education_score(jd_text, resume_text):
 
 def calculate_final_score(jd_text, resume_text):
     """
-    Calculate final candidate score.
+    Final score:
 
-    40% NLP similarity
-    30% skill match
-    20% experience match
-    10% education match
+    NLP similarity = 40%
+    Skills = 30%
+    Experience = 20%
+    Education = 10%
     """
 
     similarity_score = calculate_similarity(
