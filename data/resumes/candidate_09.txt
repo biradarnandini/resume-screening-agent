@@ -22,4 +22,4 @@ Projects:
 3. Inventory Management System
 
 Strengths:
-Java development, backend development, debugging, 
+Java development, backend development, debugging, teamwork

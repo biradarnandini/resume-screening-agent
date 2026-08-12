@@ -1,0 +1,112 @@
+[
+    {
+        "candidate": "candidate_09.txt",
+        "similarity_score": 40.19,
+        "skill_match": 88.24,
+        "experience_score": 75.0,
+        "education_score": 100.0,
+        "final_score": 67.55,
+        "matched_skills": "java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, jpa, hibernate, maven",
+        "recommendation": "GOOD MATCH",
+        "rank": 1
+    },
+    {
+        "candidate": "candidate_03.txt",
+        "similarity_score": 26.81,
+        "skill_match": 82.35,
+        "experience_score": 33.33,
+        "education_score": 100.0,
+        "final_score": 52.09,
+        "matched_skills": "java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jpa, hibernate, maven",
+        "recommendation": "GOOD MATCH",
+        "rank": 2
+    },
+    {
+        "candidate": "candidate_01.txt",
+        "similarity_score": 30.47,
+        "skill_match": 76.47,
+        "experience_score": 25.0,
+        "education_score": 100.0,
+        "final_score": 50.13,
+        "matched_skills": "java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, maven",
+        "recommendation": "GOOD MATCH",
+        "rank": 3
+    },
+    {
+        "candidate": "candidate_04.txt",
+        "similarity_score": 30.34,
+        "skill_match": 47.06,
+        "experience_score": 20.83,
+        "education_score": 100.0,
+        "final_score": 40.42,
+        "matched_skills": "java, core java, sql, mysql, html, css, javascript, git",
+        "recommendation": "MODERATE MATCH",
+        "rank": 4
+    },
+    {
+        "candidate": "candidate_06.txt",
+        "similarity_score": 26.22,
+        "skill_match": 35.29,
+        "experience_score": 41.67,
+        "education_score": 100.0,
+        "final_score": 39.41,
+        "matched_skills": "java, core java, sql, mysql, git, jdbc",
+        "recommendation": "MODERATE MATCH",
+        "rank": 5
+    },
+    {
+        "candidate": "candidate_05.txt",
+        "similarity_score": 20.55,
+        "skill_match": 47.06,
+        "experience_score": 25.0,
+        "education_score": 100.0,
+        "final_score": 37.34,
+        "matched_skills": "java, sql, html, css, javascript, git, github, react",
+        "recommendation": "MODERATE MATCH",
+        "rank": 6
+    },
+    {
+        "candidate": "candidate_08.txt",
+        "similarity_score": 15.29,
+        "skill_match": 41.18,
+        "experience_score": 0.0,
+        "education_score": 100.0,
+        "final_score": 28.47,
+        "matched_skills": "java, core java, sql, html, css, javascript, git",
+        "recommendation": "MODERATE MATCH",
+        "rank": 7
+    },
+    {
+        "candidate": "candidate_07.txt",
+        "similarity_score": 9.84,
+        "skill_match": 5.88,
+        "experience_score": 29.17,
+        "education_score": 100.0,
+        "final_score": 21.53,
+        "matched_skills": "sql",
+        "recommendation": "WEAK MATCH",
+        "rank": 8
+    },
+    {
+        "candidate": "candidate_02.txt",
+        "similarity_score": 12.05,
+        "skill_match": 17.65,
+        "experience_score": 16.67,
+        "education_score": 50.0,
+        "final_score": 18.45,
+        "matched_skills": "sql, html, css",
+        "recommendation": "WEAK MATCH",
+        "rank": 9
+    },
+    {
+        "candidate": "candidate_10.txt",
+        "similarity_score": 11.49,
+        "skill_match": 0.0,
+        "experience_score": 16.67,
+        "education_score": 0.0,
+        "final_score": 7.93,
+        "matched_skills": "",
+        "recommendation": "WEAK MATCH",
+        "rank": 10
+    }
+]
