@@ -6,9 +6,9 @@
         "experience_score": 75.0,
         "education_score": 100.0,
         "final_score": 67.55,
-        "matched_skills": "java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, jpa, hibernate, maven",
+        "matched_skills": [],
         "recommendation": "GOOD MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Good candidate with several relevant skills and reasonable alignment with the job requirements.",
         "rank": 1
     },
     {
@@ -18,9 +18,9 @@
         "experience_score": 33.33,
         "education_score": 100.0,
         "final_score": 52.09,
-        "matched_skills": "java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jpa, hibernate, maven",
+        "matched_skills": [],
         "recommendation": "GOOD MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Good candidate with several relevant skills and reasonable alignment with the job requirements.",
         "rank": 2
     },
     {
@@ -30,9 +30,9 @@
         "experience_score": 25.0,
         "education_score": 100.0,
         "final_score": 50.13,
-        "matched_skills": "java, core java, sql, mysql, html, css, javascript, spring boot, rest api, git, github, jdbc, maven",
+        "matched_skills": [],
         "recommendation": "GOOD MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Good candidate with several relevant skills and reasonable alignment with the job requirements.",
         "rank": 3
     },
     {
@@ -42,9 +42,9 @@
         "experience_score": 20.83,
         "education_score": 100.0,
         "final_score": 40.42,
-        "matched_skills": "java, core java, sql, mysql, html, css, javascript, git",
+        "matched_skills": [],
         "recommendation": "MODERATE MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Moderate candidate with some relevant skills, but noticeable gaps in the required qualifications.",
         "rank": 4
     },
     {
@@ -54,9 +54,9 @@
         "experience_score": 41.67,
         "education_score": 100.0,
         "final_score": 39.41,
-        "matched_skills": "java, core java, sql, mysql, git, jdbc",
+        "matched_skills": [],
         "recommendation": "MODERATE MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Moderate candidate with some relevant skills, but noticeable gaps in the required qualifications.",
         "rank": 5
     },
     {
@@ -66,9 +66,9 @@
         "experience_score": 25.0,
         "education_score": 100.0,
         "final_score": 37.34,
-        "matched_skills": "java, sql, html, css, javascript, git, github, react",
+        "matched_skills": [],
         "recommendation": "MODERATE MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Moderate candidate with some relevant skills, but noticeable gaps in the required qualifications.",
         "rank": 6
     },
     {
@@ -78,9 +78,9 @@
         "experience_score": 0.0,
         "education_score": 100.0,
         "final_score": 28.47,
-        "matched_skills": "java, core java, sql, html, css, javascript, git",
+        "matched_skills": [],
         "recommendation": "MODERATE MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Moderate candidate with some relevant skills, but noticeable gaps in the required qualifications.",
         "rank": 7
     },
     {
@@ -90,9 +90,9 @@
         "experience_score": 29.17,
         "education_score": 100.0,
         "final_score": 21.53,
-        "matched_skills": "sql",
+        "matched_skills": [],
         "recommendation": "WEAK MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Weak match with significant gaps between the candidate profile and job requirements.",
         "rank": 8
     },
     {
@@ -102,9 +102,9 @@
         "experience_score": 16.67,
         "education_score": 50.0,
         "final_score": 18.45,
-        "matched_skills": "sql, html, css",
+        "matched_skills": [],
         "recommendation": "WEAK MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Weak match with significant gaps between the candidate profile and job requirements.",
         "rank": 9
     },
     {
@@ -114,9 +114,9 @@
         "experience_score": 16.67,
         "education_score": 0.0,
         "final_score": 7.93,
-        "matched_skills": "",
+        "matched_skills": [],
         "recommendation": "WEAK MATCH",
-        "reasoning": "AI reasoning unavailable: OpenAI API error 401: {\n  \"error\": {\n    \"message\": \"Incorrect API key provided: ''. You can find your API key at https://platform.openai.com/account/api-keys.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"invalid_api_key\"\n  }\n}",
+        "reasoning": "Weak match with significant gaps between the candidate profile and job requirements.",
         "rank": 10
     }
 ]
