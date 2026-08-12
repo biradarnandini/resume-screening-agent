@@ -1,0 +1,21 @@
+Name: Rahul Patil
+
+Education:
+Bachelor of Engineering in Mechanical Engineering, XYZ College, 2025
+CGPA: 7.8
+
+Skills:
+Python, Machine Learning, Pandas, NumPy, SQL, HTML, CSS
+
+Experience:
+Machine Learning Intern
+4 months
+
+Worked on data preprocessing and machine learning models.
+
+Projects:
+1. House Price Prediction
+2. Customer Churn Prediction
+
+Strengths:
+Analytical thinking, Python programming, data analysis

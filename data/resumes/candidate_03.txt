@@ -1,0 +1,23 @@
+Name: Priya Kulkarni
+
+Education:
+Bachelor of Engineering in Computer Science, DEF Engineering College, 2025
+CGPA: 8.7
+
+Skills:
+Java, Core Java, OOP, SQL, MySQL, HTML, CSS, JavaScript,
+Spring Boot, REST API, JPA, Hibernate, Git, GitHub, Maven
+
+Experience:
+Java Developer Intern, Tech Solutions
+8 months
+
+Worked on Spring Boot REST APIs, MySQL databases, JPA/Hibernate,
+unit testing, debugging, and Git.
+
+Projects:
+1. Banking Management System
+2. Employee Management REST API
+
+Strengths:
+Problem solving, teamwork, communication

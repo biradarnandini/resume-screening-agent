@@ -1,0 +1,19 @@
+Name: Meera Patil
+
+Education:
+Bachelor of Engineering in Computer Science, STU Engineering College, 2026
+CGPA: 8.1
+
+Skills:
+Java, Core Java, OOP, SQL, HTML, CSS, JavaScript, Git
+
+Experience:
+Fresher
+
+Projects:
+1. College Management System
+2. Java Quiz Application
+3. Student Registration System
+
+Strengths:
+Java programming, problem solving, willingness to learn

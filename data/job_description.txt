@@ -1,0 +1,31 @@
+Junior Java Full Stack Developer
+
+We are looking for a Junior Java Full Stack Developer to join our software engineering team.
+
+Requirements:
+
+- Bachelor's degree in Computer Science, Information Technology, or a related field.
+- 0–2 years of software development experience.
+- Strong knowledge of Core Java and Object-Oriented Programming.
+- Knowledge of SQL and MySQL databases.
+- Familiarity with HTML, CSS, and JavaScript.
+- Basic knowledge of Spring Boot and REST APIs.
+- Understanding of Git and GitHub.
+- Good problem-solving and communication skills.
+
+Preferred Skills:
+
+- Knowledge of React or Angular.
+- Experience with JDBC or JPA/Hibernate.
+- Familiarity with Maven.
+- Understanding of software development lifecycle and debugging.
+
+Responsibilities:
+
+- Develop and maintain Java-based applications.
+- Write clean and maintainable code.
+- Work with SQL databases.
+- Develop and test REST APIs.
+- Debug and resolve software issues.
+- Collaborate with team members.
+- Participate in code reviews and software development activities.

@@ -1,0 +1,23 @@
+Name: Rahul Mehta
+
+Education:
+Bachelor of Engineering in Computer Science, PQR College, 2025
+CGPA: 8.5
+
+Skills:
+Python, Machine Learning, Pandas, NumPy, Scikit-learn,
+SQL, Data Analysis
+
+Experience:
+Machine Learning Intern
+7 months
+
+Worked on data preprocessing, machine learning models,
+Python programming and data analysis.
+
+Projects:
+1. Customer Churn Prediction
+2. House Price Prediction
+
+Strengths:
+Python, analytical thinking, machine learning

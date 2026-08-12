@@ -1,0 +1,25 @@
+Name: Vikram Singh
+
+Education:
+Bachelor of Engineering in Computer Science, UVW Institute, 2024
+CGPA: 8.6
+
+Skills:
+Java, Core Java, OOP, SQL, MySQL, Spring Boot, REST API,
+JPA, Hibernate, JDBC, Maven, Git, GitHub, HTML, CSS, JavaScript
+
+Experience:
+Java Developer
+1.5 years
+
+Developed Spring Boot REST APIs and Java web applications.
+Worked with MySQL, JPA/Hibernate, JDBC and Maven.
+Performed debugging, testing and code reviews.
+
+Projects:
+1. E-commerce REST API
+2. Employee Management Application
+3. Inventory Management System
+
+Strengths:
+Java development, backend development, debugging, 

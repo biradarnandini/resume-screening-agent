@@ -1,0 +1,22 @@
+Name: Sneha Desai
+
+Education:
+Bachelor of Engineering in Information Science, JKL Institute, 2025
+CGPA: 8.3
+
+Skills:
+HTML, CSS, JavaScript, React, Bootstrap, Git, GitHub, SQL
+
+Experience:
+Frontend Developer Intern
+6 months
+
+Developed responsive web pages using HTML, CSS, JavaScript,
+React and Bootstrap.
+
+Projects:
+1. E-commerce Frontend
+2. Portfolio Website
+
+Strengths:
+UI development, creativity, communication

@@ -1,0 +1,21 @@
+Name: Rohan Verma
+
+Education:
+Bachelor of Commerce, XYZ University, 2025
+CGPA: 7.5
+
+Skills:
+MS Office, Excel, Communication, Basic Python
+
+Experience:
+Business Operations Intern
+4 months
+
+Worked on Excel reports, documentation and administrative tasks.
+
+Projects:
+1. Sales Report Analysis
+2. Excel Dashboard
+
+Strengths:
+Communication, documentation, organization

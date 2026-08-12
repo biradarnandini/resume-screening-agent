@@ -1,0 +1,23 @@
+Name: Ananya Sharma
+
+Education:
+Bachelor of Engineering in Computer Science, ABC Engineering College, 2025
+CGPA: 8.4
+
+Skills:
+Java, Core Java, OOP, SQL, MySQL, HTML, CSS, JavaScript,
+Spring Boot, REST API, JDBC, Git, GitHub, Maven
+
+Experience:
+Software Developer Intern, XYZ Technologies
+6 months
+
+Worked on Java-based web applications, REST APIs, MySQL databases,
+JDBC, debugging, and Git-based development.
+
+Projects:
+1. Student Management System
+2. E-commerce Web Application
+
+Strengths:
+Problem solving, communication, debugging, teamwork

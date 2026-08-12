@@ -1,0 +1,22 @@
+Name: Kiran Joshi
+
+Education:
+Bachelor of Engineering in Computer Science, MNO College, 2024
+CGPA: 7.9
+
+Skills:
+Java, Core Java, OOP, SQL, MySQL, JDBC, Git
+
+Experience:
+Junior Software Intern
+10 months
+
+Worked on Java applications, JDBC database connectivity,
+SQL queries and debugging.
+
+Projects:
+1. Employee Management System
+2. JDBC Banking Application
+
+Strengths:
+Database programming, Java, debugging

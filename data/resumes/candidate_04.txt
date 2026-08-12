@@ -1,0 +1,21 @@
+Name: Arjun Rao
+
+Education:
+Bachelor of Engineering in Computer Science, GHI College, 2025
+CGPA: 8.0
+
+Skills:
+Java, Core Java, OOP, SQL, MySQL, HTML, CSS, JavaScript, Git
+
+Experience:
+Software Engineering Intern, ABC Software
+5 months
+
+Worked with Java applications, SQL queries, debugging, and Git.
+
+Projects:
+1. Student Management System
+2. Online Library System
+
+Strengths:
+Java programming, problem solving, teamwork
